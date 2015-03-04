@@ -3,12 +3,7 @@
 
 ## Versions
 
-##### Stable:
-
-
-##### Beta:
-
-The current beta version is **0.1.0**
+The current beta release version is **0.1.0**
 
 ##Views
 
