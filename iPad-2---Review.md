@@ -1,3 +1,4 @@
 btcPOS iPad2 view...
 
-![](screen-shots/ipad2-intro.png)
+
+
