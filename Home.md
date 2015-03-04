@@ -5,9 +5,11 @@
 
 ##### Stable:
 
-* [[btcPOS on a iPad 2]]
-
 The current stable version is **0.1.0**
+
+##Views
+* [Test](http://geopay.me)
+* [[btcPOS on a iPad 2]]
 
 ##### The Future:
 
