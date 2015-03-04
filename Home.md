@@ -5,7 +5,7 @@
 
 ##### Stable:
 
-* [[btcPOS on iPad 2]]
+* [[btcPOS on a iPad 2]]
 
 The current stable version is **0.1.0**
 
