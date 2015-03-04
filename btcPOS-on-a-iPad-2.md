@@ -1,4 +1,4 @@
-btcPOS iPad2 view...
+btcPOS iPad2 view...2
 
 
 <div align="center">
