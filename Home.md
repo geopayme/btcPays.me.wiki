@@ -5,7 +5,10 @@
 
 ##### Stable:
 
-The current stable version is **0.1.0**
+
+##### Beta:
+
+The current beta version is **0.1.0**
 
 ##Views
 * [Test](http://geopay.me)
