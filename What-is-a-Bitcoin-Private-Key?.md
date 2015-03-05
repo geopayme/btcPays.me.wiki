@@ -1,1 +1,3 @@
 # How to Use It, Keep it Safe!
+
+**What is Bitcoin?** Bitcoin is a digital currency and a payment system that was introduced as an open source software by Satoshi Nakamoto who developed it. It utilizes peer to peer technology since money can be transferred from one individual to another directly without the involvement of a central bank. All payments are usually recorded on a public ledger. Individuals using software such as wallet software can get to send and receive bitcoins electronically through a PC, smartphone or web app.
