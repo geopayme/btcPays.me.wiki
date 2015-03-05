@@ -13,12 +13,17 @@ Creating a passphrase follows similar rules to creating a traditional password, 
 
 At this point, you should have something that looks like: **_copy indicate trap bright_**
 
+![Passphrase Option 1](https://github.com/geopayme/btcPays.me/blob/master/screen-shots/passphrase-one.png)
+
 You can stop there if you’d like, or you can add some extra strength by following these steps:
 Make a few of the letters upper-case.
 
 3. Add in a few number and symbols.
 
 After applying those rules, it will look something like: **_Copy indicate 48 Trap (#) bright_**
+
+![Passphrase Option 1](https://github.com/geopayme/btcPays.me/blob/master/screen-shots/passphrase-two.png)
+
 
 **Things to avoid:**
 
