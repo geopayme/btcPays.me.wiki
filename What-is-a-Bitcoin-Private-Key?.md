@@ -4,7 +4,7 @@
 
 # What is a Bitcoin Private Key?
 
-**What is a bitcoin private key?** Bitcoin private key is a secret number generated to allow individuals to spend their bitcoins. When users are issued with a bitcoin address, they are also issued with a bitcoin private key. It is usually a 256 bit number and since it is the golden ticket that allows an individual to spend his or her bitcoins, it needs to be kept safe and securely. An example of a bitcoin private key is _16qT2iLQ7d5MiEkKWYau6mfRNHUFZ3NzHz_. This is our bitcoin private key, `_U2FsdGVkX19f9suXqR/h+lbkabUBVAoAouJWla/dJrXV8V0PYkjFN9b4GV0is26Kpz/JT4KL7fSXvMi6GAZYYDbT1Z37Ndpl3Xfq495aiRE1MzobYwf2nA7kfx18Dp58HRWRCm3D7BFwLpiYlAjQ0VQN7SpMJpjVJKIx6292/+s=_` by the way. A private key can be used to accept accept or bitcoin.
+**What is a bitcoin private key?** Bitcoin private key is a secret number generated to allow individuals to spend their bitcoins. When users are issued with a bitcoin address, they are also issued with a bitcoin private key. It is usually a 256 bit number and since it is the golden ticket that allows an individual to spend his or her bitcoins, it needs to be kept safe and securely. An example of a bitcoin private key is _16qT2iLQ7d5MiEkKWYau6mfRNHUFZ3NzHz_. This is bitcoin private key that btcPays.me generates, `_U2FsdGVkX19f9suXqR/h+lbkabUBVAoAouJWla/dJrXV8V0PYkjFN9b4GV0is26Kpz/JT4KL7fSXvMi6GAZYYDbT1Z37Ndpl3Xfq495aiRE1MzobYwf2nA7kfx18Dp58HRWRCm3D7BFwLpiYlAjQ0VQN7SpMJpjVJKIx6292/+s=_` by the way. A private key can be used to accept accept or bitcoin.
 
 # How to Keep BTC Private Key Safe?
 
