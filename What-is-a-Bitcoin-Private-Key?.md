@@ -11,3 +11,8 @@
 One of the ways one can keep a bitcoin private key safely is by storing it in their computers in a disk that it encrypted. Since the bitcoin private key is short, other can get to print it on a piece of paper. This can be accomplished by using pywallet. Pywallet is a utility developed using python that allows users to extract private keys from their wallet files. The extracted files can then be printed on to a small piece of paper using a printer.
 
 In our case the private key is send to the email used to subscribe to the 'btcMerchant' or btcPays.me service.
+
+# What a Bitcoin Private Key is Used for?
+
+In order to make a transaction, the user should have availability to a tool or program that allows importing of the private key. Some wallets may make a transaction without the need of importing the private key. Others will require the private key to be swept. When private keys pass through the procedure of sweeping, a transaction will be broadcast to another address and which will include the balance.
+
