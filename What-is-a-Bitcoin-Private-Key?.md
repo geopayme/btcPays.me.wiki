@@ -18,3 +18,8 @@ In our case the private key is send to the email used to subscribe to the 'btcMe
 
 In order to make a transaction, the user should have availability to a tool or program that allows importing of the private key. Some wallets may make a transaction without the need of importing the private key. Others will require the private key to be swept. When private keys pass through the procedure of sweeping, a transaction will be broadcast to another address and which will include the balance.
 
+# How to Import a Bitcoin Private Key?
+
+How does one import a bitcoin private key? One of the methods includes the use of blockchain.info. This online tool assists users to import private keys easily. This is achieved through their wallet service which is referred to as a hybrid ewallet. Since it is an online tool, it doesn’t store your wallet information. This is kept on your browser as an encrypted file. You are required to issue your password or alias so as to access your account.
+
+**BIPS** also allows the importation of private keys easily by simply allowing the user to either type the key manually from the paper wallet or scan it using a QR reader app through a smartphone’s camera. Other bitcoin private key import providers include Mycelium which provides an android app that can be downloaded from Google play. The app allows one to either scan the code from the paper wallet or by use of cold storage.
