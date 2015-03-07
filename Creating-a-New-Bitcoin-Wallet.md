@@ -1,4 +1,4 @@
-# Creating a New Extended Key
+# What is a New Extended Key?
 
 ## **Step 1**
 This is a Bitcoin extended key, also known as an [HD Wallet](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki).
