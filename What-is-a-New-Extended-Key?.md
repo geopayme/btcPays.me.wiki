@@ -5,6 +5,8 @@ This is a Bitcoin extended key, also known as an [HD Wallet](https://github.com/
 <div align="center">
         <img width="45%" src="https://github.com/geopayme/btcPays.me/blob/master/screen-shots/HDwallet/NewHDWallet.png" alt="Create New HD Wallet -Step 1" title="Create New HD Wallet -Step 1"</img>
         <img height="0" width="8px">
+</div>
+<div align="center">
         <img width="45%" src="https://github.com/geopayme/btcPays.me/blob/master/screen-shots/HDwallet/CreateHDwallet-Ext-Key.png" alt="Create New HD Wallet -Step 2" title="Create New HD Wallet -Step 2"></img>
 </div>
 The public portion of the key is stored and used by Geopay.me to generate a separate receiving address for every payment to your account. This prevents people from seeing transactions to your account other than their own.
