@@ -1,4 +1,4 @@
-### Get a BTC wallet address for your business
+### Get a BTC wallet for your business
 
 Options:
 
