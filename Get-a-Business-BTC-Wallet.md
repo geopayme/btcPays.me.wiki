@@ -1,4 +1,4 @@
-### Get a BTC wallet for your business
+### Get a BTC wallet for your btcPOS application
 
 Options:
 
