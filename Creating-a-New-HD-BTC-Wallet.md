@@ -1,5 +1,7 @@
 # What is a New Extended Key?
 
+`Warning: This HD wallet is still under development. DO NOT USE TO STORE REAL Bitcoins..`
+
 ## **Step 1**
 This is a Bitcoin extended key, also known as an [HD Wallet](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki).
 
